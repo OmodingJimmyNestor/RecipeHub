@@ -1,0 +1,74 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #fff8f2;
+    color: #333;
+}
+header {
+    background-color: #ff7f50;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav a:hover {
+    text-decoration: underline;
+}
+.hero{
+    text-align: center;
+    padding: 2rem;
+    background-color: #ffe5d0;
+}
+.recipes {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 1rem;
+}
+.recipes article{
+    background: white;
+    padding: 1rem;
+    border-radius: 5px;
+    width: 220px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    text-align: center;
+}
+.recipes img {
+    width: 100%;
+    border-radius: 5px;
+}
+footer {
+    text-align: center;
+    background: #ff7f50;
+    color: white;
+    padding: 1rem;
+    margin-top: 2rem;
+}
+form {
+    max-width: 400px;
+    margin: auto;
+}
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+button {
+    background: #ff7f50;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover {
+    background: #e46a39
+}
